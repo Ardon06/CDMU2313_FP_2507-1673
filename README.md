@@ -23,6 +23,7 @@ Click Checkout to save the order, or Save & Exit to save the menu and close.
 - `cafe_app_2507-1673.py`: the program
 - `menu.txt`: the 10-item menu
 - `orders.txt`: saved orders from testing
+- `logo.png` the logo in the banner
 
 ## The five functions
 
