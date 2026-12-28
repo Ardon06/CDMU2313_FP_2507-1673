@@ -1,0 +1,8 @@
+Kaya Butter Toast,4.50
+Kaya Butter Toast,4.50
+Roti Canai,3.00
+TOTAL,12.00
+Cendol,5.00
+Nasi Lemak,8.90
+Kopi C,3.80
+TOTAL,17.70
