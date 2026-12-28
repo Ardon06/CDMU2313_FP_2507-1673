@@ -1,0 +1,10 @@
+M001,Kaya Butter Toast,Food,4.50,Available
+M002,Half-Boiled Eggs,Food,3.80,Available
+M003,Nasi Lemak,Food,8.90,Available
+M004,Char Kuey Teow,Food,10.50,Sold Out
+M005,Roti Canai,Food,3.00,Available
+M006,Kopi O Ice,Drink,3.50,Available
+M007,Kopi C,Drink,3.80,Available
+M008,Teh Tarik,Drink,3.50,Available
+M009,Pandan Kaya Cake,Dessert,5.50,Sold Out
+M010,Cendol,Dessert,5.00,Available
