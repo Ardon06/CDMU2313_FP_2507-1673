@@ -33,7 +33,6 @@ reads the menu file line by line, splits each line by commas, converts the price
 loops through the menu and returns the index of the matching ID, ignoring upper and lower case. It returns -1 if there is no match.
 
 - **add_to_order(menu, order, item_id)**:
-
 uses search_item() to find the item. It rejects a missing or sold-out item, otherwise it adds [name, price] to the order.
 
 - **calculate_total(order)**: 
