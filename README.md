@@ -1,5 +1,5 @@
 ##CDMU2313 Basic Programming FINAL PRACTICAL ASSIGNMENT: CAFÉ MENU ORDERING APP
-# Ardon's Cafe - Menu Ordering App
+# Ardon's Kopitiam - Menu Ordering App
 
 - **Name:** TAN DONG
 - **Student ID:** 2507-1673
