@@ -20,7 +20,7 @@ Click Checkout to save the order, or Save & Exit to save the menu and close.
 
 ## Files
 
-- `cafe_app_2507-1673.py: the program
+- `cafe_app_2507-1673.py`: the program
 - `menu.txt`: the 10-item menu
 - `orders.txt`: saved orders from testing
 
