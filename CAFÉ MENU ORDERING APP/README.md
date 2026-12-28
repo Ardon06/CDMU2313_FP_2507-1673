@@ -11,7 +11,7 @@
 
 ## How to run
 
-1. Keep `cafe_app_2507-1673.py` and `menu.txt` in the same folder.
+1. Keep `cafe_app_2507-1673.py` ,`menu.txt`, `logo.png` in the same folder.
 2. Open a terminal in that folder.
 3. Run `python cafe_app_2507-1673.py`.
 
@@ -23,6 +23,7 @@ Click Checkout to save the order, or Save & Exit to save the menu and close.
 - `cafe_app_2507-1673.py`: the program
 - `menu.txt`: the 10-item menu
 - `orders.txt`: saved orders from testing
+- `logo.png` the logo in the banner
 
 ## The five functions
 
